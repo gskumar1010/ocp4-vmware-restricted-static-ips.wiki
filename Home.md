@@ -3,8 +3,8 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
 1. Set up the helper node
 * Install Ansible
-`Yum install yum-utils. 
- subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms. 
+`Yum install yum-utils<br> 
+ subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms
  yum install -y ansible`
 * Set up HAProxy
 [https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration](https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration)
