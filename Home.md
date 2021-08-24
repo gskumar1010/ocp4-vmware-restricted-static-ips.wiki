@@ -3,9 +3,11 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
 1. Set up the helper node
 * Install Ansible
-`Yum install yum-utils<br> 
- subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms
- yum install -y ansible`
+`Yum install yum-utils. 
+
+  subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms. 
+
+   yum install -y ansible`
 * Set up HAProxy
 [https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration](https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration)
 
@@ -13,19 +15,26 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
   sudo vi /etc/hosts
 
-` 192.168.29.50 helpernode.domain.com helpernode`
-  `192.168.29.50 apps.ocp48.domain.com `
-  `192.168.29.62 api.ocp48.domain.com `
+  ` 192.168.29.50 helpernode.domain.com helpernode` 
 
-  `192.168.29.180 bootstrap.ocp48.domain.com `
-  `192.168.29.181 master0.ocp48.domain.com `
-  `192.168.29.182 master1.ocp48.domain.com `
-  `192.168.29.183 master2.ocp48.domain.com `
+    `192.168.29.50 apps.ocp48.domain.com ` 
+
+    `192.168.29.62 api.ocp48.domain.com `
+
+    `192.168.29.180 bootstrap.ocp48.domain.com `
+ 
+    `192.168.29.181 master0.ocp48.domain.com `
+
+    `192.168.29.182 master1.ocp48.domain.com `
+
+    `192.168.29.183 master2.ocp48.domain.com `
 
 
-  `192.168.29.191 worker0.ocp48.domain.com `
-  `192.168.29.192 worker1.ocp48.domain.com `
-  `192.168.29.193 worker2.ocp48.domain.com   ` 
+    `192.168.29.191 worker0.ocp48.domain.com `
+
+    `192.168.29.192 worker1.ocp48.domain.com `
+
+    `192.168.29.193 worker2.ocp48.domain.com   ` 
    
    sudo vim /etc/dnsmasq.conf
     -- can we have a sample conf file in here ??
