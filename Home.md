@@ -11,20 +11,19 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
 * Set up dnsmasq
   
- sudo vi /etc/hosts
- `192.168.29.50 helpernode.domain.com helpernode
-  192.168.29.50 apps.ocp48.domain.com 
-  192.168.29.62 api.ocp48.domain.com 
+` 192.168.29.50 helpernode.domain.com helpernode`
+  `192.168.29.50 apps.ocp48.domain.com `
+  `192.168.29.62 api.ocp48.domain.com `
 
-  192.168.29.180 bootstrap.ocp48.domain.com 
-  192.168.29.181 master0.ocp48.domain.com 
-  192.168.29.182 master1.ocp48.domain.com 
-  192.168.29.183 master2.ocp48.domain.com 
+  `192.168.29.180 bootstrap.ocp48.domain.com `
+  `192.168.29.181 master0.ocp48.domain.com `
+  `192.168.29.182 master1.ocp48.domain.com `
+  `192.168.29.183 master2.ocp48.domain.com `
 
 
-  192.168.29.191 worker0.ocp48.domain.com 
-  192.168.29.192 worker1.ocp48.domain.com 
-  192.168.29.193 worker2.ocp48.domain.com`     
+  `192.168.29.191 worker0.ocp48.domain.com `
+  `192.168.29.192 worker1.ocp48.domain.com `
+  `192.168.29.193 worker2.ocp48.domain.com   ` 
 
   Systemctl restart dnsmasq
   ping api.ocp48.domain.com and make sure it resolves
