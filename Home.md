@@ -3,11 +3,12 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
 1. Set up the helper node
 * Install Ansible
-`Yum install yum-utils. 
 
-  subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms. 
+  `Yum install yum-utils. `
 
-   yum install -y ansible`
+  `subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms. `
+
+   `yum install -y ansible`
 * Set up HAProxy
 [https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration](https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration)
 
@@ -50,12 +51,12 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 2. git clone [https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git](https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git)
 
 Make sure to check out the correct branch
-Update group_vars/all.yaml file with the desired values
+
+Update group_vars/all.yaml file with the desired values. Please validate that the domain name matches with values given in /etc/hosts file, dnsmasq.conf
 
 `ansible-playbook -i staging restricted_static_ips_ova.yml`
 
-3. After the cluster is Installed
-   Mirror the catalog [https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks](https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks)
+3. After the cluster is Installed, then Mirror the catalog  [https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks](https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks)
 
 
 			
