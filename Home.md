@@ -44,7 +44,7 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
   ping api.ocp48.domain.com and make sure it resolves
 
 
-* [https://github.com/jimbarlow/ocp4-vsphere-upi-automation/blob/cidr-options/restricted.md](			https://github.com/jimbarlow/ocp4-vsphere-upi-automation/blob/cidr-options/restricted.md)
+*  Follow instructions in and make sure OCP cluster is disconnected and helper has access to internet[https://github.com/jimbarlow/ocp4-vsphere-upi-automation/blob/cidr-options/restricted.md](			https://github.com/jimbarlow/ocp4-vsphere-upi-automation/blob/cidr-options/restricted.md)
 
 
 2. git clone [https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git](https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git)
