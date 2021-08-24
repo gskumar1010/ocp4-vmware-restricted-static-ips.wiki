@@ -40,6 +40,7 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
     -- can we have a sample conf file in here ??
 
   Systemctl restart dnsmasq
+
   ping api.ocp48.domain.com and make sure it resolves
 
 
