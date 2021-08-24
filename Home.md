@@ -57,8 +57,3 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
   `ansible-playbook -i staging restricted_static_ips_ova.yml -vvv`
 
-3. After the cluster is Installed, then Mirror the catalog  [https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks](https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks)
-
-*   podman login -u username -p password --authfile ./local_pullsecret.json helpernode.domain.com:5000
-
-			
