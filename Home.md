@@ -10,7 +10,9 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 [https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration](https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration)
 
 * Set up dnsmasq
-  
+
+  sudo vi /etc/hosts
+
 ` 192.168.29.50 helpernode.domain.com helpernode`
   `192.168.29.50 apps.ocp48.domain.com `
   `192.168.29.62 api.ocp48.domain.com `
@@ -24,6 +26,9 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
   `192.168.29.191 worker0.ocp48.domain.com `
   `192.168.29.192 worker1.ocp48.domain.com `
   `192.168.29.193 worker2.ocp48.domain.com   ` 
+   
+   sudo vim /etc/dnsmasq.conf
+    -- can we have a sample conf file in here ??
 
   Systemctl restart dnsmasq
   ping api.ocp48.domain.com and make sure it resolves
