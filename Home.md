@@ -50,11 +50,11 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
 2. git clone [https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git](https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git)
 
-Make sure to check out the correct branch
+   Make sure to check out the correct branch
 
-Update group_vars/all.yaml file with the desired values. Please validate that the domain name matches with values given in /etc/hosts file, dnsmasq.conf
+   Update group_vars/all.yaml file with the desired values. Please validate that the domain name matches with values given in /etc/hosts file, dnsmasq.conf
 
-`ansible-playbook -i staging restricted_static_ips_ova.yml`
+  `ansible-playbook -i staging restricted_static_ips_ova.yml`
 
 3. After the cluster is Installed, then Mirror the catalog  [https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks](https://docs.openshift.com/container-platform/4.8/operators/admin/olm-restricted-networks.html#olm-mirror-catalog_olm-restricted-networks)
 
