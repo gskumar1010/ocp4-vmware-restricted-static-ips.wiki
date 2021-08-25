@@ -11,7 +11,7 @@
 ```
 subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms
 
-sudo dnf -y install yum-utils vim wget git python3 ansible dnsmasq haproxy httpd-tools
+sudo dnf -y install yum-utils vim wget git ansible dnsmasq haproxy httpd-tools
 ```
 
 ### Set the firewall 
