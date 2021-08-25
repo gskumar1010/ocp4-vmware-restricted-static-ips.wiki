@@ -13,17 +13,18 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
   `sudo dnf -y install yum-utils vim wget git python3 ansible dnsmasq haproxy. `
 
 * Set the firewall 
-
+```
 $ sudo firewall-cmd --add-port={80/tcp,443/tcp,6443/tcp,22623/tcp,32700/tcp,1936/tcp,5000/tcp} --permanent
 $ sudo firewall-cmd --reload
-
-`
+```
+## SELinux settings for HAProxy
+```
 sudo semanage port  -a 22623 -t http_port_t -p tcp
 sudo semanage port  -a 6443 -t http_port_t -p tcp
 sudo semanage port  -a 32700 -t http_port_t -p tcp
 sudo semanage port  -a 1936 -t http_port_t -p tcp
 sudo semanage port  -l  | grep -w http_port_t
-`
+```
 
 $ sudo firewall-cmd --reload
 
