@@ -17,7 +17,6 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 $ sudo firewall-cmd --add-port={80/tcp,443/tcp,6443/tcp,22623/tcp,32700/tcp,1936/tcp,5000/tcp} --permanent
 $ sudo firewall-cmd --reload
 
-
 `
 sudo semanage port  -a 22623 -t http_port_t -p tcp
 sudo semanage port  -a 6443 -t http_port_t -p tcp
@@ -28,15 +27,17 @@ sudo semanage port  -l  | grep -w http_port_t
 
 $ sudo firewall-cmd --reload
 
-
 * Set up HAProxy
 [https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration](https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration)
 
 * Sample HAProxy Config File
 
- [HAProxy config file ](https://raw.githubusercontent.com/jimbarlow/ocp4-config-files/master/haproxy.cfg)
+[HAProxy config file ](https://raw.githubusercontent.com/jimbarlow/ocp4-config-files/master/haproxy.cfg)
+
 
 * Set up dnsmasq
+
+
 
   sudo vi /etc/hosts
 
@@ -54,15 +55,17 @@ $ sudo firewall-cmd --reload
 
     `192.168.29.183 master2.ocp48.domain.com `
 
-
     `192.168.29.191 worker0.ocp48.domain.com `
 
     `192.168.29.192 worker1.ocp48.domain.com `
 
     `192.168.29.193 worker2.ocp48.domain.com   ` 
-   
-   sudo vim /etc/dnsmasq.conf
-    -- can we have a sample conf file in here ??
+  
+  We will be using the organization's DNS, but should for some reason we want to delegate a lab range, this can help
+  sudo vim /etc/dnsmasq.conf
+
+[Sample dnsmasq file](https://raw.githubusercontent.com/jimbarlow/ocp4-config-files/master/dnsmasq.conf)
+
 
   Systemctl restart dnsmasq
 
