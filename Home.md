@@ -80,7 +80,7 @@ $ sudo firewall-cmd --reload
 
 2. git clone [https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git](https://github.com/jimbarlow/ocp4-vsphere-upi-automation.git)
 
-   Make sure to check out the correct branch
+   All updates are in the master branch at this point.
 
    Update group_vars/all.yaml file with the desired values. Please validate that the domain name matches with values given in /etc/hosts file, dnsmasq.conf
 
