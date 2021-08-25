@@ -1,19 +1,18 @@
 
 # Welcome to the ocp4-vmware-restricted-static-ips wiki!
 
-
 ## Set up the helper node
 
 ### Ensure hostname is set 
-  `sudo hostnamectl set-hostname podman.example.com `
+    sudo hostnamectl set-hostname podman.example.com
 
 ### Install Ansible and Dependencies
 
 ```
-subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms. `
+subscription-manager repos --enable=ansible-2.9-for-rhel-8-x86_64-rpms
 
-sudo dnf -y install yum-utils vim wget git python3 ansible dnsmasq haproxy. `
-111
+sudo dnf -y install yum-utils vim wget git python3 ansible dnsmasq haproxy httpd-tools
+```
 
 ### Set the firewall 
 ```
