@@ -17,6 +17,7 @@ Welcome to the ocp4-vmware-restricted-static-ips wiki!
 $ sudo firewall-cmd --add-port={80/tcp,443/tcp,6443/tcp,22623/tcp,32700/tcp,1936/tcp,5000/tcp} --permanent
 $ sudo firewall-cmd --reload
 
+
 `
 sudo semanage port  -a 22623 -t http_port_t -p tcp
 sudo semanage port  -a 6443 -t http_port_t -p tcp
@@ -28,10 +29,12 @@ sudo semanage port  -l  | grep -w http_port_t
 $ sudo firewall-cmd --reload
 
 
-
-   `yum install -y ansible`
 * Set up HAProxy
 [https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration](https://github.com/tosin2013/openshift-4-deployment-notes/tree/master/haproxy-configuration)
+
+* Sample HAProxy Config File
+
+ [HAProxy config file ](https://raw.githubusercontent.com/jimbarlow/ocp4-config-files/master/haproxy.cfg)
 
 * Set up dnsmasq
 
