@@ -62,9 +62,10 @@ $ sudo firewall-cmd --reload
     `192.168.29.193 worker2.ocp48.domain.com   ` 
   
   We will be using the organization's DNS, but should for some reason we want to delegate a lab range, this can help
-  sudo vim /etc/dnsmasq.conf
+  sudo vim /etc/dnsmasq.conf  *Note: the following DNS file imports the /etc/hosts file for its entries other than the wild cards.
 
 [Sample dnsmasq file](https://raw.githubusercontent.com/jimbarlow/ocp4-config-files/master/dnsmasq.conf)
+
 
 
   Systemctl restart dnsmasq
@@ -73,6 +74,7 @@ $ sudo firewall-cmd --reload
 
 
 *  Follow instructions in below link to make sure that OCP cluster is disconnected but helper has access to internet [https://github.com/jimbarlow/ocp4-vsphere-upi-automation/blob/cidr-options/restricted.md](			https://github.com/jimbarlow/ocp4-vsphere-upi-automation/blob/cidr-options/restricted.md)
+
 
 *   On the helper node if public/private keys are not already generated, then use ssh-keygen and generate them 
 
